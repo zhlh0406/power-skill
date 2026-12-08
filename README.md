@@ -7,6 +7,7 @@
 ## 仓库内容
 
 - [`skills/power-skill/`](skills/power-skill/SKILL.md) 包含主 Skill，以及功率级、磁件、器件选型、布局、热管理、反馈和 EMI 参考。
+- [`skills/easyeda-cli/`](skills/easyeda-cli/SKILL.md) 提供嘉立创 EDA 专业版的命令行操作流程。将该目录复制到 Codex 的个人技能目录后，使用 `$easyeda-cli` 调用。已在桌面客户端 V4.1.126 实测会话、脚本调用和格式校验。
 - [`examples/`](examples/README.md) 存放可复现的测试需求、工程样例及验证记录。目前只有案例说明。
 
 ## 安装与调用
